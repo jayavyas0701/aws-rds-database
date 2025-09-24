@@ -48,6 +48,7 @@ The following values must be used:
   db_name  = "replicaPostgresql"
   username = "replica_postgresql"
   password = "UberSecretPassword"
+  manage_master_user_password = false
 ```
 Take a screenshot of your succesfully created database, e.g.,
 ![alt text](image-2.png)
